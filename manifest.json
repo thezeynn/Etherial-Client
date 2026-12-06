@@ -1,13 +1,13 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "notes": "",
-  "generatedAtUtc": "2026-12-05T21:51:49.0669435Z",
+  "generatedAtUtc": "2026-12-06T22:22:24.5243899Z",
   "baseUrl": "https://raw.githubusercontent.com/thezeynn/Etherial-Client/main/",
   "files": [
     {
       "relativePath": "AtelierClothingClient/AtelierClothingClient.dll",
-      "sha256": "802e48d8d74c0ed947a6857631f4624c6367dfbc18d9e3df059647154520f2cb",
-      "size": 382464,
+      "sha256": "b9fa3b4c74ffb32d184dd36a4e0ff70c223ca8222448e1c5e07cd87a5b8ed44f",
+      "size": 387072,
       "downloadUrl": null
     },
     {
