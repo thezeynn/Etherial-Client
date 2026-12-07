@@ -1,7 +1,7 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.5",
   "notes": "",
-  "generatedAtUtc": "2026-12-07T19:50:31.5069745Z",
+  "generatedAtUtc": "2026-12-07T21:38:39.4195165Z",
   "baseUrl": "https://raw.githubusercontent.com/thezeynn/Etherial-Client/main/",
   "files": [
     {
@@ -24,8 +24,8 @@
     },
     {
       "relativePath": "EtherialAutoConnect/EtherialAutoConnect.dll",
-      "sha256": "685d2114bfe8e2b5e94f347a5fd10d6f1e417923c48cb4b32cac5d2715d6e8a9",
-      "size": 1462272,
+      "sha256": "a9e4bc35f41646e9598927d5939caed008c69a1e84c653f41911c8f8483d9413",
+      "size": 3782656,
       "downloadUrl": null
     },
     {
