@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-07T20:32:38.5698153Z",
+  "activeServerId": "localhost-dev",
+  "discordUrl": "https://discord.gg/etherialrp",
+  "websiteUrl": "https://etherialrp.com",
+  "discordClientId": "1578556272486387764",
+  "heroBannerUrl": "",
+  "gitHubUpdateRepo": "thezeynn/Etherial-Launcher",
+  "launcherUpdateUrl": "",
+  "autoUpdateLauncher": true,
+  "maintenance": {
+    "enabled": false,
+    "message": "Sunucu \u015Fu anda planl\u0131 bak\u0131mda. K\u0131sa s\u00FCre i\u00E7inde tekrar a\u00E7\u0131lacakt\u0131r.",
+    "estimatedEndUtc": "",
+    "remoteMaintenanceUrl": ""
+  },
+  "clientSync": {
+    "sourceMode": "RemoteManifest",
+    "remoteManifestUrl": "https://raw.githubusercontent.com/thezeynn/Etherial-Client/main/manifest.json",
+    "remoteZipUrl": "",
+    "targetSubfolder": "Modules",
+    "autoSyncBeforeLaunch": true,
+    "cleanManagedOrphans": true
+  },
+  "servers": [
+    {
+      "id": "localhost-dev",
+      "name": "Etherial Roleplay",
+      "host": "127.0.0.1",
+      "port": 27015,
+      "queryPort": 27015,
+      "password": "",
+      "description": "Yerel geli\u015Ftirme ve client test sunucusu (BattlEye kapal\u0131).",
+      "mapName": "PEI / Custom RP",
+      "maxPlayers": 64,
+      "useBattlEye": false,
+      "autoConnect": true,
+      "extraArgs": "",
+      "tags": [
+        "Localhost",
+        "BattlEye\u0027s\u0131z",
+        "Test"
+      ],
+      "requiredWorkshopIds": []
+    },
+    {
+      "id": "etherial-main",
+      "name": "Etherial Roleplay #1 \u2014 Ana Sunucu",
+      "host": "play.etherialrp.com",
+      "port": 27015,
+      "queryPort": 27015,
+      "password": "",
+      "description": "Resmi Etherial Roleplay sunucusu. \u00D6zel Client mod\u00FCl\u00FC gereklidir.",
+      "mapName": "Etherial City",
+      "maxPlayers": 100,
+      "useBattlEye": false,
+      "autoConnect": true,
+      "extraArgs": "",
+      "tags": [
+        "Roleplay",
+        "Ana Sunucu",
+        "Custom Client"
+      ],
+      "requiredWorkshopIds": []
+    }
+  ],
+  "announcements": [
+    {
+      "id": "ann-1",
+      "badge": "G\u00DCNCELLEME",
+      "version": "",
+      "title": "Etherial Roleplay Launcher v1.0 Yay\u0131nda",
+      "summary": "Tek t\u0131kla Client dosya do\u011Frulama, BattlEye\u0027s\u0131z h\u0131zl\u0131 ba\u015Flatma ve do\u011Frudan sunucu ba\u011Flant\u0131s\u0131 aktif.",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "ann-2",
+      "badge": "CLIENT",
+      "version": "",
+      "title": "\u00D6zel Client Mod\u00FClleri Otomatik Aktar\u0131l\u0131r",
+      "summary": "ClientFiles klas\u00F6r\u00FCne veya uzak sunucu adresine koydu\u011Funuz t\u00FCm dosyalar oyun ba\u015Flat\u0131lmadan \u00F6nce otomatik e\u015Fitlenir.",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "ann-3",
+      "badge": "BA\u011ELANTI",
+      "version": "",
+      "title": "Localhost \u0026 Canl\u0131 IP H\u0131zl\u0131 Ge\u00E7i\u015F",
+      "summary": "Sunucular sekmesinden veya ana ekrandan IP/Port bilgisini an\u0131nda de\u011Fi\u015Ftirip do\u011Frudan ba\u011Flanabilirsiniz.",
+      "date": "2026-12-05"
+    }
+  ]
+}
